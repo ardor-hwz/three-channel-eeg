@@ -1,0 +1,6 @@
+/data/
+/results/
+/study/*.csv
+__pycache__/
+*.py[cod]
+.venv/
