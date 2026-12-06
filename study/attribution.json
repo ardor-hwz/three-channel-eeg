@@ -1,0 +1,29 @@
+{
+  "bootstrap": {
+    "seed": 20261126,
+    "replicates": 50000
+  },
+  "teacher_seeds": [17, 29, 43],
+  "student_seeds": [17, 29, 43],
+  "additional_student_seeds": [59, 71],
+  "mismatched_window_seed": 2026120504,
+  "allocation_seeds": [
+    2026120501, 2026120502, 2026120503, 2026120504, 2026120505,
+    2026120506, 2026120507, 2026120508, 2026120509, 2026120510
+  ],
+  "replication_groups": {
+    "Oz": ["FT9", "T7", "TP9", "P7", "O1", "Oz", "O2", "P8", "TP10", "T8", "FT10"],
+    "Cz": ["Fp1", "Fz", "F3", "F7", "FC5", "FC1", "C3", "Cz", "C4", "FC6", "FC2", "F4", "F8", "Fp2"],
+    "Pz": ["CP5", "CP1", "Pz", "P3", "P4", "CP6", "CP2"]
+  },
+  "equivalence_margins_pp": [0.5, 1.0],
+  "holm_ba_family": [
+    ["pointwise_preprocessing", "preprocessing_x_width_interaction", "participants"],
+    ["window_mean_and_pooling", "PC_minus_Person", "participants"],
+    ["window_mean_and_pooling", "PC_minus_Class", "participants"],
+    ["window_mean_and_pooling", "H_minus_PC", "participants"],
+    ["half_coverage", "T50_minus_W50", "crossed"],
+    ["half_coverage", "T50_minus_T50_mis", "crossed"],
+    ["five_student_seeds", "C_prime_minus_B_prime", "participants"]
+  ]
+}
