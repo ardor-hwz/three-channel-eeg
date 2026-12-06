@@ -1,9 +1,5 @@
 # Participant-linked soft-target levels retain most of the multichannel-to-three-channel EEG distillation gain under segment normalization
 
-**Xueping Li, Qiaoling Wang, Wenhao Zhao, Yuan Yang and Zhibo Pang**  
-Correspondence · Xueping Li (<lixueping@xaut.edu.cn>)  
-Software implementation and maintenance · Wenhao Zhao
-
 ## Overview
 
 Wearable drowsiness monitors must classify short, low-density electroencephalography (EEG) segments from unseen individuals without test-time calibration, whereas laboratory datasets routinely record 30 or 32 scalp channels during model development. This repository accompanies our study of training-time multichannel-to-three-channel (`Oz`, `Cz`, `Pz`) supervision under strict leave-one-participant-out (LOPO) evaluation across two public driving-fatigue cohorts:
